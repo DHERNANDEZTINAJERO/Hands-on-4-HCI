@@ -1,0 +1,14 @@
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.log
+.vscode/
+.vs/
+build/
+Debug/
+Release/
+Thumbs.db
+.DS_Store
