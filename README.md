@@ -41,7 +41,7 @@ Consulta las guías de cada tutorial para conocer los controles. Los ejecutables
 
 ## Video explicativo
 
-Pendiente de incorporar el enlace al video del equipo.
+https://drive.google.com/file/d/11FqH-J6JJdNpMOPBAl55eJ4f3Qh4wp6X/view?usp=sharing
 
 ## Referencias
 
